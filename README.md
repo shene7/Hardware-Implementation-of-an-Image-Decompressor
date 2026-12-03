@@ -64,4 +64,4 @@ The RAM initialization files (`C8.mif`, `C16.mif`, and `RAM_init.mif`) are inclu
 
 ## Credits
 
-This repository includes course-provided interface modules, testbench scaffolding, and the Python reference model alongside our project implementation. The original copyright notices are retained in those files. The team report is available in `doc/fangm16_shene7_3dq5_report.pdf`.
+This repository includes course-provided interface modules, testbench scaffolding, and the Python reference model alongside our project implementation. The original copyright notices are retained in those files.
